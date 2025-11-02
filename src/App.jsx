@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Products from "./products.jsx";
 import Messages from "./messages.jsx";
+import Users from "./users.jsx"
+import Form from "./forms.jsx"
 import "./App.css"
 
 export default function App() {
@@ -15,12 +17,16 @@ export default function App() {
       <nav className="links">
         <button onClick={() => setPage("products")}>Products</button>
         <button onClick={() => setPage("messages")}>Messages</button>
+        <button onClick={() => setPage("users")}>Users</button>
+        <button onClick={() => setPage("form")}>Form</button>
       </nav>
 
       <hr />
 
       {page === "products" && <Products />}
       {page === "messages" && <Messages />}
+      {page === "users" && <Users />}
+      {page === "form" && <Form />}
     </div>
   );
 }
