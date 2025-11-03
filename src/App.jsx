@@ -5,6 +5,8 @@ import Products from "./products.jsx";
 import Messages from "./messages.jsx";
 import Users from "./users.jsx"
 import Form from "./forms.jsx"
+import Favoritecolor from "../hooks/useState.jsx";
+import Hook from "../hooks/useEffect.jsx";
 import "./App.css"
 
 export default function App() {
@@ -19,6 +21,9 @@ export default function App() {
         <button onClick={() => setPage("messages")}>Messages</button>
         <button onClick={() => setPage("users")}>Users</button>
         <button onClick={() => setPage("form")}>Form</button>
+        <button onClick={() => setPage("color")}>Color</button>
+        <button onClick={( ) => setPage("hook")}>Hooks</button>
+        
       </nav>
 
       <hr />
@@ -27,6 +32,8 @@ export default function App() {
       {page === "messages" && <Messages />}
       {page === "users" && <Users />}
       {page === "form" && <Form />}
+      {page==="color" && <Favoritecolor />}
+      {page === "hook" && <Hook />}
     </div>
   );
 }
